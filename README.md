@@ -1,6 +1,6 @@
 # Hi, I'm Suraj Chelani 👋
 
-Backend Software Engineer with ~3.5 years of experience building cloud-native, distributed systems — currently working across CRM platforms, ETL pipelines, and event-driven microservices.
+Backend Software Engineer with ~4 years of experience building cloud-native, distributed systems — currently working across CRM platforms, ETL pipelines, and event-driven microservices.
 
 ## What I work with
 - **Languages / Backend:** Java, Python, SQL, Spring Boot, Microservices, Event-Driven Architecture, REST APIs
