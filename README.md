@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Suraj Chelani 👋
 
-<!--
-**Suraj8982/Suraj8982** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Backend Software Engineer with ~3.5 years of experience building cloud-native, distributed systems — currently working across CRM platforms, ETL pipelines, and event-driven microservices.
 
-Here are some ideas to get you started:
+## What I work with
+- **Languages / Backend:** Java, Python, SQL, Spring Boot, Microservices, Event-Driven Architecture, REST APIs
+- **Cloud & Infra:** AWS (EC2, RDS, S3, SQS, SNS), Docker, CI/CD
+- **Data:** PostgreSQL, Elasticsearch, DynamoDB, Apache Airflow, Databricks
+- **Currently exploring:** distributed transaction patterns (Saga, CQRS, Event Sourcing), production LLM reliability (hallucination mitigation)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I'm building
+- [`SagaCQRSEStore`](https://github.com/Suraj8982/SagaCQRSEStore) — a distributed transaction management system implementing the Saga pattern with CQRS and Event Sourcing.
+
+## Currently
+🔭 Working on backend systems in the CRM domain, focused on scalability and reliability at [Accolite Digital](https://www.accolite.com/).
+🌱 Deepening my data structures & algorithms fundamentals and system design skills.
+
+## Reach me
+[LinkedIn] https://www.linkedin.com/in/suraj-chelani-468b55170/ · surajchelani012@gmail.com
