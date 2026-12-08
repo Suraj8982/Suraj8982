@@ -1,6 +1,6 @@
 # Hi, I'm Suraj Chelani 👋
 
-Backend Software Engineer with 4+ years of experience designing and operating cloud-native, distributed systems across CRM, e-commerce, and data platforms.
+Backend Software Engineer with 4.8 years of experience designing and operating cloud-native, distributed systems across CRM, e-commerce, and data platforms.
 
 ## What I work with
 - **Languages / Backend:** Java, Python, SQL, Spring Boot, Microservices, Event-Driven Architecture, REST APIs
@@ -20,4 +20,4 @@ Backend Software Engineer with 4+ years of experience designing and operating cl
 🌱 Deepening my data structures & algorithms fundamentals and system design skills.
 
 ## Reach me
-[LinkedIn] https://www.linkedin.com/in/suraj-chelani-468b55170/ · surajchelani012@gmail.com
+[LinkedIn] https://www.linkedin.com/in/surajchelani/ · surajchelani012@gmail.com
