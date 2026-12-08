@@ -1,23 +1,38 @@
 # Hi, I'm Suraj Chelani 👋
 
-Backend Software Engineer with 4.8 years of experience designing and operating cloud-native, distributed systems across CRM, e-commerce, and data platforms.
+I'm a Senior Software Engineer with 4.5 years of experience building Java and Spring Boot microservices on AWS. I currently work at Bounteous (formerly Accolite Digital) on revenue analytics and sales forecasting, including LLM features in production.
+
+## Featured project: LeaseLedger
+
+**[Live demo](https://day7qponw62sz.cloudfront.net)** · **[Code](https://github.com/Suraj8982/LeaseLedger)**
+
+[![CI](https://github.com/Suraj8982/LeaseLedger/actions/workflows/ci.yml/badge.svg)](https://github.com/Suraj8982/LeaseLedger/actions/workflows/ci.yml)
+
+A rent management app for the UAE, where a year's rent is often paid in a few cheques. Managers create leases and track payments; tenants pay by card and report maintenance problems.
+
+- **Payments:** Stripe Checkout in test mode, with signed, idempotent webhooks and protection against duplicate charges
+- **Concurrency:** row locks stop two people leasing the same unit, proven by a test with eight simultaneous requests
+- **Reliability:** notifications go through a transactional outbox and Amazon SQS, so a queue or mail outage doesn't lose them
+- **Delivery:** 94 tests, and GitHub Actions deploys only when they pass
+
+Built with Java 17, Spring Boot, PostgreSQL, React, TypeScript, AWS and Docker. The demo's free server sleeps when idle, so it can take a minute or two to wake up.
 
 ## What I work with
-- **Languages / Backend:** Java, Python, SQL, Spring Boot, Microservices, Event-Driven Architecture, REST APIs
-- **Cloud & Infra:** AWS (EC2, RDS, S3, SQS, SNS), Docker, CI/CD
-- **Data:** PostgreSQL, Elasticsearch, DynamoDB, Apache Airflow, Databricks
-- **Currently exploring:** distributed transaction patterns (Saga, CQRS, Event Sourcing), production LLM reliability (hallucination mitigation)
 
-## What I'm building
-- **[LeaseLedger](https://github.com/Suraj8982/LeaseLedger)**: a full-stack rent management app for the UAE market, with card payments. [Live demo](https://day7qponw62sz.cloudfront.net) (the free server can take a minute or two to wake up).
-  - Stripe Checkout in test mode, with signed, idempotent webhooks and protection against duplicate charges
-  - Row locking to stop double bookings, and a transactional outbox with Amazon SQS for notifications
-  - Java 17, Spring Boot, PostgreSQL, React, TypeScript, AWS, Docker and GitHub Actions
-- [`SagaCQRSEStore`](https://github.com/Suraj8982/SagaCQRSEStore) — a distributed transaction management system implementing the Saga pattern with CQRS and Event Sourcing.
+| | |
+|---|---|
+| **Languages** | Java, Python, SQL, JavaScript, TypeScript |
+| **Backend** | Spring Boot, Spring Data JPA, Hibernate, REST APIs, microservices, RabbitMQ |
+| **Frontend** | React, HTML, CSS |
+| **Cloud and DevOps** | AWS (EC2, RDS, S3, SQS, SNS, CloudFront), Docker, GitHub Actions, CircleCI |
+| **Data** | PostgreSQL, MySQL, MongoDB, DynamoDB, Apache Airflow, Databricks |
+| **AI** | Prompt engineering, LLM output guardrails, Claude Code |
+| **Monitoring** | Splunk, Kibana, Datadog |
 
-## Currently
-🔭 Working on backend systems in the CRM domain, focused on scalability and reliability at [Accolite Digital](https://www.accolite.com/).
-🌱 Deepening my data structures & algorithms fundamentals and system design skills.
+## Certification
 
-## Reach me
-[LinkedIn] https://www.linkedin.com/in/surajchelani/ · surajchelani012@gmail.com
+[Claude Certified Architect - Foundations](https://credly.com/badges/73b677fb-c068-4eb5-aa21-a2fc814b1909), Anthropic
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/suraj-chelani-468b55170/) · [surajchelani012@gmail.com](mailto:surajchelani012@gmail.com)
