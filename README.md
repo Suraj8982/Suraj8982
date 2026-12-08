@@ -1,6 +1,6 @@
 # Hi, I'm Suraj Chelani 👋
 
-I'm a Senior Software Engineer with 4.5 years of experience building Java and Spring Boot microservices on AWS. I currently work at Bounteous (formerly Accolite Digital) on revenue analytics and sales forecasting, including LLM features in production.
+I'm a Senior Software Engineer with 4.8 years of experience building Java and Spring Boot microservices on AWS. I currently work at Bounteous (formerly Accolite Digital) on revenue analytics and sales forecasting, including LLM features in production.
 
 ## Featured project: LeaseLedger
 
@@ -35,4 +35,4 @@ Built with Java 17, Spring Boot, PostgreSQL, React, TypeScript, AWS and Docker. 
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/suraj-chelani-468b55170/) · [surajchelani012@gmail.com](mailto:surajchelani012@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/surajchelani/) · [surajchelani012@gmail.com](mailto:surajchelani012@gmail.com)
